@@ -1,0 +1,33 @@
+Bastiodon (M) @ Leftovers  
+Ability: Sturdy  
+Shiny: Yes  
+Tera Type: Fairy  
+EVs: 252 HP / 252 Def / 4 SpD  
+Impish Nature  
+IVs: 0 Atk  
+- Foul Play  
+- Body Press  
+- Roar  
+- Iron Defense  
+
+Shieldon (M) @ Eviolite  
+Ability: Sturdy  
+Level: 50  
+Shiny: Yes  
+Tera Type: Ghost  
+EVs: 252 HP / 4 Def / 252 SpD  
+Careful Nature  
+- Scorching Sands  
+- Roar  
+- Stealth Rock  
+- Smack Down  
+
+Gouging Fire @ Choice Band  
+Ability: Protosynthesis  
+Tera Type: Fire  
+EVs: 252 HP / 252 Atk / 4 Spe  
+Adamant Nature  
+- Raging Fury  
+- Dragon Tail  
+- Outrage  
+- Earthquake
